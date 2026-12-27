@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ACT Exercises - What Can JavaScript Do?">
+    <title>ACT Exercises | What Can JavaScript Do?</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <h2>What Can JavaScript Do?</h2>
+
+    <p>JavaScript can change HTML attribute values.</p>
+
+    <p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+    <button onclick="document.getElementById('myImage').src=bulbOn">Turn on the light</button>
+
+    <img id="myImage" src="static/images/bulb-off.svg" style="width:100px" alt="Light Bulb">
+
+    <button onclick="document.getElementById('myImage').src=bulbOff">Turn off the light</button>
+
+    <script src="static/js/script.js"></script>
+
+</body>
+</html>
